@@ -1,0 +1,29 @@
+{
+  "title": "Datos anuales de comercio exterior de Paraguay (DNIT), 2011–2026",
+  "upload_type": "dataset",
+  "description": "<p>Un Excel por año (2011–2026) y por operación (exportación e importación), armado con los datos abiertos “Nivel Ítem” de la Dirección Nacional de Ingresos Tributarios (DNIT), con descripciones, regímenes, el motivo del arancel en las importaciones y alertas de posibles errores de peso. 2026: enero a octubre.</p><p>Fuente: DNIT, datos abiertos de aduanas. Proyecto independiente; no representa a la DNIT.</p>",
+  "creators": [
+    {
+      "name": "Ortiz Valenzano, Silvia Mercedes",
+      "orcid": "0009-0003-2557-7826"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "language": "spa",
+  "keywords": [
+    "comercio exterior",
+    "datos de aduana",
+    "DNIT",
+    "exportaciones",
+    "importaciones",
+    "Paraguay",
+    "datos abiertos"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://silvia-mov.github.io/comercio-exterior-paraguay-acuerdos/aduana.html",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
