@@ -1,5 +1,7 @@
 # Datos anuales de comercio exterior de Paraguay (DNIT)
 
+[![DOI](https://zenodo.org/badge/github/1462827156.svg)](https://doi.org/10.5281/zenodo.24783054)
+
 Un Excel por año (2011–2026) y por operación (exportación e importación), armado con los datos abiertos
 "Nivel Item" de la Dirección Nacional de Ingresos Tributarios (DNIT, https://datosabiertos.aduana.gov.py).
 
@@ -26,3 +28,9 @@ Cada archivo tiene: **Datos** (Calibri 10), **Descripciones** (texto de cada pos
 Código: `python/dnit_raw_por_anio.py` en
 [comercio-exterior-paraguay-acuerdos](https://github.com/silvia-mov/comercio-exterior-paraguay-acuerdos).
 Proyecto independiente; no representa a la DNIT.
+
+## Cómo citar
+
+> Ortiz Valenzano, S. M. (2026). *Datos anuales de comercio exterior de Paraguay (DNIT), 2011–2026* [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24783054
+
+El DOI lleva siempre a la última versión archivada en Zenodo.
