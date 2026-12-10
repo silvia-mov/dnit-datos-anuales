@@ -23,7 +23,7 @@ Cada archivo tiene: **Datos** (Calibri 10), **Descripciones** (texto de cada pos
   Turismo de Compras (IVA ≈ 1,25 %) u otro IVA reducido.
 - **ALERTA_PESO**: avisa cuando el valor por kilo se aleja 50 veces o más de lo habitual para ese código NCM en el
   año (posible error en los kilos), o cuando no hay kilos.
-- Valores en dólares, salvo IMPONIBLE GS y los impuestos, en guaraníes. 2026: enero a octubre.
+- Valores en dólares, salvo IMPONIBLE GS y los impuestos, en guaraníes. 2026: enero a noviembre.
 
 Código: `python/dnit_raw_por_anio.py` en
 [comercio-exterior-paraguay-acuerdos](https://github.com/silvia-mov/comercio-exterior-paraguay-acuerdos).
