@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/github/1462827156.svg)](https://doi.org/10.5281/zenodo.24783054)
 
-Un Excel por año (2011–2026) y por operación (exportación e importación), armado con los datos abiertos
+Un Excel por año (2004–2026) y por operación (exportación e importación), armado con los datos abiertos
 "Nivel Item" de la Dirección Nacional de Ingresos Tributarios (DNIT, https://datosabiertos.aduana.gov.py).
 
 Cada archivo tiene: **Datos** (Calibri 10), **Descripciones** (texto de cada posición),
@@ -23,6 +23,10 @@ Cada archivo tiene: **Datos** (Calibri 10), **Descripciones** (texto de cada pos
   Turismo de Compras (IVA ≈ 1,25 %) u otro IVA reducido.
 - **ALERTA_PESO**: avisa cuando el valor por kilo se aleja 50 veces o más de lo habitual para ese código NCM en el
   año (posible error en los kilos), o cuando no hay kilos.
+- **2004–2010**: comparados con el Banco Central del Paraguay (series por partida y país, sin electricidad,
+  SE_CUENTA = SI), las importaciones coinciden (98–101 %) y las exportaciones quedan algo por debajo (85–97 %;
+  el porcentaje de cada año está en la hoja Notas). Antes de 2004 los datos abiertos de la DNIT están incompletos
+  (exportaciones desde julio de 2002, importaciones con meses faltantes o con valores imposibles) y no se publican.
 - Valores en dólares, salvo IMPONIBLE GS y los impuestos, en guaraníes. 2026: enero a noviembre.
 
 Código: `python/dnit_raw_por_anio.py` en
@@ -31,6 +35,6 @@ Proyecto independiente; no representa a la DNIT.
 
 ## Cómo citar
 
-> Ortiz Valenzano, S. M. (2026). *Datos anuales de comercio exterior de Paraguay (DNIT), 2011–2026* [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24783054
+> Ortiz Valenzano, S. M. (2026). *Datos anuales de comercio exterior de Paraguay (DNIT), 2004–2026* [Conjunto de datos]. Zenodo. https://doi.org/10.5281/zenodo.24783054
 
 El DOI lleva siempre a la última versión archivada en Zenodo.
