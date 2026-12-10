@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Si usás estos datos, citalos así y citá también la fuente original (DNIT)."
 type: dataset
 title: "Datos anuales de comercio exterior de Paraguay (DNIT), 2011–2026"
-abstract: "Un Excel por año (2011–2026) y por operación (exportación e importación), armado con los datos abiertos “Nivel Ítem” de la Dirección Nacional de Ingresos Tributarios (DNIT), con descripciones, regímenes, el motivo del arancel en las importaciones y alertas de posibles errores de peso. 2026: enero a octubre."
+abstract: "Un Excel por año (2011–2026) y por operación (exportación e importación), armado con los datos abiertos “Nivel Ítem” de la Dirección Nacional de Ingresos Tributarios (DNIT), con descripciones, regímenes, el motivo del arancel en las importaciones y alertas de posibles errores de peso. 2026: enero a noviembre."
 authors:
   - family-names: "Ortiz Valenzano"
     given-names: "Silvia Mercedes"
