@@ -22,7 +22,7 @@ Cada archivo tiene: **Datos** (Calibri 10), **Descripciones** (texto de cada pos
 - **Noviembre de 2022** (importaciones): la DNIT publicó el arancel (DERECHO) en 0 en todos los ítems de ese mes y el monto quedó
   sumado en OTROS. Esas dos columnas están como las publicó la DNIT. La columna ARANCEL_NOV_2022_ESTIMADO_GS del archivo de
   2022 es una estimación propia de lo que falta: arancel del año = DERECHO + ARANCEL_NOV_2022_ESTIMADO_GS. MOTIVO_ARANCEL ya la
-  tiene en cuenta. Código: `python/excel_arancel_nov_2022.py`, en el repositorio que se indica abajo.
+  tiene en cuenta. Código: `python/arancel_nov_2022.py`, en el repositorio que se indica abajo.
 - **REGIMEN_TRIBUTARIO** (importaciones): según el IVA pagado sobre la base imponible: sin IVA, IVA 5%, IVA 10%,
   Turismo de Compras (IVA ≈ 1,25%) u otro IVA reducido.
 - **MOTIVO_ARANCEL y REGIMEN_TRIBUTARIO** se clasifican ítem por ítem antes de sumar, así ninguna fila mezcla casos distintos. Las dos columnas
