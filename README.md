@@ -13,22 +13,25 @@ Cada archivo tiene: **Datos** (Calibri 10), **Descripciones** (texto de cada pos
 - No se filtró ningún régimen.
 - **SE_CUENTA**: para sumar el comercio sin contar dos veces, filtrar SE_CUENTA = SI (solo regímenes
   definitivos). La mercadería que pasa por zona franca figura al entrar (NO) y al salir al país (SI).
-- **MOTIVO_ARANCEL** (importaciones): con acuerdo, pagó arancel, AEC 0 %, o la lista de Paraguay notificada al
+- **MOTIVO_ARANCEL** (importaciones): con acuerdo, pagó arancel, AEC 0%, o la lista de Paraguay notificada al
   MERCOSUR que explica el arancel cero (Bienes de Capital, Informática y Telecomunicaciones, Lista Nacional de
   Excepciones, Materias Primas); si no, otra ley o régimen nacional.
-  "Con acuerdo, pero AEC 0 %" = declaró un acuerdo para un producto que ya tiene arancel 0 para todos (el acuerdo
+  "Con acuerdo, pero AEC 0%" = declaró un acuerdo para un producto que ya tiene arancel 0 para todos (el acuerdo
   no le da ventaja). El AEC es el de la versión de la NCM vigente cada año (63 versiones de SAREM, 2002–2026, en
   [nomenclaturas-y-correlaciones-del-mercosur](https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur)).
 - **Noviembre de 2022** (importaciones): la DNIT publicó el arancel (DERECHO) en 0 en todos los ítems de ese mes y el monto quedó
   sumado en OTROS. Esas dos columnas están como las publicó la DNIT. La columna ARANCEL_NOV_2022_ESTIMADO_GS del archivo de
   2022 es una estimación propia de lo que falta: arancel del año = DERECHO + ARANCEL_NOV_2022_ESTIMADO_GS. MOTIVO_ARANCEL ya la
   tiene en cuenta. Código: `python/excel_arancel_nov_2022.py`, en el repositorio que se indica abajo.
-- **REGIMEN_TRIBUTARIO** (importaciones): según el IVA pagado sobre la base imponible: sin IVA, IVA 5 %, IVA 10 %,
-  Turismo de Compras (IVA ≈ 1,25 %) u otro IVA reducido.
+- **REGIMEN_TRIBUTARIO** (importaciones): según el IVA pagado sobre la base imponible: sin IVA, IVA 5%, IVA 10%,
+  Turismo de Compras (IVA ≈ 1,25%) u otro IVA reducido.
+- **2025** (importaciones): MOTIVO_ARANCEL y REGIMEN_TRIBUTARIO se clasifican ítem por ítem antes de sumar, así ninguna fila mezcla casos
+  distintos. En los demás años la etiqueta es de la fila completa, que puede juntar ítems con y sin arancel o con distinto IVA. Las dos
+  columnas son cálculo propio, no vienen de la DNIT.
 - **ALERTA_PESO**: avisa cuando el valor por kilo se aleja 50 veces o más de lo habitual para ese código NCM en el
   año (posible error en los kilos), o cuando no hay kilos.
 - **2004–2010**: comparados con el Banco Central del Paraguay (series por partida y país, sin electricidad,
-  SE_CUENTA = SI), las importaciones coinciden (98–101 %) y las exportaciones quedan algo por debajo (85–97 %;
+  SE_CUENTA = SI), las importaciones coinciden (98–101%) y las exportaciones quedan algo por debajo (85–97%;
   el porcentaje de cada año está en la hoja Notas). Antes de 2004 los datos abiertos de la DNIT están incompletos
   (exportaciones desde julio de 2002, importaciones con meses faltantes o con valores imposibles) y no se publican.
 - Valores en dólares, salvo IMPONIBLE GS y los impuestos, en guaraníes. 2026: enero a noviembre.
