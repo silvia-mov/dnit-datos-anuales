@@ -25,9 +25,8 @@ Cada archivo tiene: **Datos** (Calibri 10), **Descripciones** (texto de cada pos
   tiene en cuenta. Código: `python/excel_arancel_nov_2022.py`, en el repositorio que se indica abajo.
 - **REGIMEN_TRIBUTARIO** (importaciones): según el IVA pagado sobre la base imponible: sin IVA, IVA 5%, IVA 10%,
   Turismo de Compras (IVA ≈ 1,25%) u otro IVA reducido.
-- **2025** (importaciones): MOTIVO_ARANCEL y REGIMEN_TRIBUTARIO se clasifican ítem por ítem antes de sumar, así ninguna fila mezcla casos
-  distintos. En los demás años la etiqueta es de la fila completa, que puede juntar ítems con y sin arancel o con distinto IVA. Las dos
-  columnas son cálculo propio, no vienen de la DNIT.
+- **MOTIVO_ARANCEL y REGIMEN_TRIBUTARIO** se clasifican ítem por ítem antes de sumar, así ninguna fila mezcla casos distintos. Las dos columnas
+  son cálculo propio, no vienen de la DNIT.
 - **ALERTA_PESO**: avisa cuando el valor por kilo se aleja 50 veces o más de lo habitual para ese código NCM en el
   año (posible error en los kilos), o cuando no hay kilos.
 - **2004–2010**: comparados con el Banco Central del Paraguay (series por partida y país, sin electricidad,
