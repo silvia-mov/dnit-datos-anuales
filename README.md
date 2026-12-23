@@ -19,6 +19,10 @@ Cada archivo tiene: **Datos** (Calibri 10), **Descripciones** (texto de cada pos
   "Con acuerdo, pero AEC 0 %" = declaró un acuerdo para un producto que ya tiene arancel 0 para todos (el acuerdo
   no le da ventaja). El AEC es el de la versión de la NCM vigente cada año (63 versiones de SAREM, 2002–2026, en
   [nomenclaturas-y-correlaciones-del-mercosur](https://github.com/silvia-mov/nomenclaturas-y-correlaciones-del-mercosur)).
+- **Noviembre de 2022** (importaciones): la DNIT publicó el arancel (DERECHO) en 0 en todos los ítems de ese mes y el monto quedó
+  sumado en OTROS. Esas dos columnas están como las publicó la DNIT. La columna ARANCEL_NOV_2022_ESTIMADO_GS del archivo de
+  2022 es una estimación propia de lo que falta: arancel del año = DERECHO + ARANCEL_NOV_2022_ESTIMADO_GS. MOTIVO_ARANCEL ya la
+  tiene en cuenta. Código: `python/excel_arancel_nov_2022.py`, en el repositorio que se indica abajo.
 - **REGIMEN_TRIBUTARIO** (importaciones): según el IVA pagado sobre la base imponible: sin IVA, IVA 5 %, IVA 10 %,
   Turismo de Compras (IVA ≈ 1,25 %) u otro IVA reducido.
 - **ALERTA_PESO**: avisa cuando el valor por kilo se aleja 50 veces o más de lo habitual para ese código NCM en el
